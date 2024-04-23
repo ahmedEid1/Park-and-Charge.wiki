@@ -11,3 +11,6 @@ This section outlines the specific functionalities implemented in the applicatio
 
 - **Concept 1**: Description and role in the application.
 - **Concept 2**: Description and role in the application.
+
+---
+[Back to Main Page](./Home)
