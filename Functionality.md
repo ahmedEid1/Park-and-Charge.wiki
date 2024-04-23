@@ -59,7 +59,7 @@ This section outlines the specific functionalities implemented in the applicatio
   - **Purpose**: Enhances navigability and usability of the platform by visually integrating geographical data.
 
 ----
-## [functionality/domain](domain-page)
+## [Domain](domain-page)
 ---
 
 [Back to Main Page](./Home)
