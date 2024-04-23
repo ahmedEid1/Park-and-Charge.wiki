@@ -5,6 +5,7 @@ Welcome to the wiki documentation of our application scenario. Here you can find
 ## Contents
 - [Summary](./Summary)
 - [Functional Requirements](./Functional Requirements)
+- [Domain](./Domain)
 - [Architecture Design](./Architecture-Design)
 - [Implementation](./Implementation)
 
