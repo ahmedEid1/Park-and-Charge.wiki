@@ -58,15 +58,54 @@ This section outlines the specific functionalities implemented in the applicatio
   - **Actors**: All users
   - **Purpose**: Enhances navigability and usability of the platform by visually integrating geographical data.
 
-## Domain Concepts
+----
 
-- **Concept 1**: **Charging Station**
-  - **Description**: A facility equipped with one or more chargers for electric vehicles, which can be booked and managed via the platform.
-  - **Role in Application**: Central to the operation of the platform, providing the necessary service around which the application is built.
+# Domain Concepts
 
-- **Concept 2**: **Booking**
-  - **Description**: A reservation made by a user for a specific charging station at a designated time and price.
-  - **Role in Application**: Fundamental for ensuring the usage of charging stations is organized and conflicts between users are avoided.
+This section provides an overview of the key domain concepts within the Park and Charge Platform, aligned with the Domain-Driven Design (DDD) principles. The UML diagram illustrates the entities, their attributes, and the relationships between them.
+
+## Entities
+
+### Station Owner
+- **Attributes**: OwnerID, Name, Email, Password, PaymentInfo
+- **Description**: Represents the proprietors of charging stations. They manage station details and bookings, and have access to usage statistics and financial transactions.
+
+### Car Owner
+- **Attributes**: UserID, Name, Email, Password, PaymentInfo
+- **Description**: Represents the users who own electric vehicles and are looking to book charging stations. They can search, book, and make payments for charging stations.
+
+### Charging Station
+- **Attributes**: StationID, OwnerID, Location, Capacity, AvailabilityStatus
+- **Description**: Physical locations equipped with charging equipment for electric vehicles, owned by station owners and available for bookings by car owners.
+
+### Booking
+- **Attributes**: BookingID, UserID, StationID, StartTime, EndTime, Price
+- **Description**: The action of reserving a charging station for a specified time at a certain price, made by car owners.
+
+### Payment
+- **Attributes**: PaymentID, BookingID, Amount, PaymentDate
+- **Description**: Financial transactions corresponding to bookings made by car owners.
+
+## Relationships
+
+- **Station Owner to Charging Station**: A station owner can manage multiple charging stations, reflected by a one-to-many relationship.
+- **Car Owner to Booking**: Car owners can have multiple bookings, making this a one-to-many relationship.
+- **Charging Station to Booking**: Each charging station can have multiple bookings at different times, hence a one-to-many relationship.
+- **Booking to Payment**: Each booking results in one payment, establishing a one-to-one relationship.
+
+## UML Domain Model
+
+Below is the UML domain model which visualizes the entities and their relationships.
+
+![diagram__2_](uploads/d47d0b5c1b84a848301cad254c3a4d0e/diagram__2_.png)
+
+## Concept Descriptions
+
+### Charging Station
+- **Role in Application**: The fundamental entity that provides the service for which the platform is built, acting as the cornerstone for all transactions and interactions within the application.
+
+### Booking
+- **Role in Application**: The critical process that organizes the use of charging stations, avoiding scheduling conflicts and ensuring an orderly operation of services provided by the platform.
 
 ---
 
