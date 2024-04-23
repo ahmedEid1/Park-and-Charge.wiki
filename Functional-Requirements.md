@@ -58,8 +58,6 @@ This section outlines the specific functionalities implemented in the applicatio
   - **Actors**: All users
   - **Purpose**: Enhances navigability and usability of the platform by visually integrating geographical data.
 
-----
-## [Domain](domain-page)
 ---
 
 [Back to Main Page](./Home)
