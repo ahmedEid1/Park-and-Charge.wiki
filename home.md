@@ -4,7 +4,7 @@ Welcome to the wiki documentation of our application scenario. Here you can find
 
 ## Contents
 - [Summary](./Summary)
-- [Functionality](./Functionality)
+- [Functional Requirements](./Functionality)
 - [Architecture Design](./Architecture-Design)
 - [Implementation](./Implementation)
 
