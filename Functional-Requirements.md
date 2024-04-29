@@ -6,10 +6,10 @@ This section outlines the specific functionalities implemented in the applicatio
   - **Description**: Allows new users to register by providing necessary details including name, contact information, and payment details. Essential for user identification and transaction management.
   - **Priority**: High
   - **Actors**: New users
-  - **Purpose**: Ensures that all users are properly authenticated and able to engage securely with the platform's services.
+  - **Purpose**: Ensures that all users are properly authenticated and able to engage securely with the platform's services, and distingue between different types of users.
 
 - **Function 2**: **Charging Station Management**
-  - **Description**: Enables users to create, modify, view, and delete information about their charging stations. This includes details such as location, capacity, and availability.
+  - **Description**: Enables users to create, modify, view, and delete information about their charging stations. This includes details such as location, capacity, price, and availability.
   - **Priority**: High
   - **Actors**: Charging station owners
   - **Purpose**: Allows station owners to effectively manage their resources and ensure accurate data is available to potential users.
@@ -48,7 +48,7 @@ This section outlines the specific functionalities implemented in the applicatio
   - **Description**: Owners can cancel a charging process that is currently in progress. This feature needs strict controls to avoid misuse.
   - **Priority**: Medium
   - **Actors**: Charging station owners
-  - **Purpose**: Provides an emergency control to station owners to manage ongoing operations effectively.
+  - **Purpose**: Provides emergency control to station owners to manage ongoing operations effectively.
 
 - **Function 9**: **Display Charging Stations on Map**
   - **Description**: Visually display the location of free charging stations on a map to help users find stations conveniently.
