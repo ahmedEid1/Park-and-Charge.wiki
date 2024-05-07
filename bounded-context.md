@@ -8,3 +8,5 @@
 | **Payment**              | Managing payments and financial transactions               | - **Payment**: Records payment transactions for bookings |
 | **Statistics and Analytics** | Analyzing station usage and providing insights to owners | - **Statistics**: Aggregates usage data to analyze booking frequency and revenue |
 
+----
+![image](uploads/ae6a54711dd69406499bd12b3fdc6562/image.png)
