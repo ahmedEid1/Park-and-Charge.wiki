@@ -24,3 +24,5 @@
 
 - **Anti-Corruption Layer**:
   - The **Booking Context** verifies station availability via an abstraction layer, protecting against tight coupling with the Charging Station Management Context.
+----
+![image](uploads/bb5759c0f15e507d260789dba1e7b96e/image.png)
