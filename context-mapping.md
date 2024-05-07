@@ -9,4 +9,4 @@
 | **Booking Context**                 | Customer-Supplier       | Supply booking data to the ***Payment Context** for payment processing. |
 | **Statistics and Analytics Context**               | Conformist             |consumes and conforms to the data provided by the **Booking Context**  and the **Charging Station Management Context** to provide meaningful analytics.
 ----
-![image](uploads/8373e5573d77d0266edd7add67eab185/image.png)
+![image](uploads/a59ee854d6a5b4e99c6659397506dd60/image.png)
