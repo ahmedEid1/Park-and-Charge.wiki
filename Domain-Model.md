@@ -66,3 +66,5 @@
 5. **Charging Station to Booking**: A charging station can have multiple bookings over different time intervals.
 6. **Car Owner to Booking**: A car owner can have multiple bookings.
 7. **Booking to Payment**: Each booking results in one payment.
+----
+![image](uploads/e690f7f0a5ef1ee79bb9c6d5c4c671e1/image.png)
