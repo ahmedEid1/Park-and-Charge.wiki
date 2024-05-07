@@ -5,10 +5,9 @@
 | Bounded Context                     | Context Mapping Pattern | Relationship Description                                           |
 |--------------------------------------|-------------------------|--------------------------------------------------------------------|
 | **User Management Context**         | Customer-Supplier       | Provides user data to the Booking Context for car owners.         |
-| **Charging Station Management Context** | Conformist            | Provides usage data to the Statistics and Analytics Context.       |
 | **Booking Context**                 | Anti-Corruption Layer   | Verifies station availability from the Charging Station Management Context without directly coupling to its model. |
 | **Booking Context**                 | Customer-Supplier       | Sends confirmed booking data to the Payment Context for payment processing. |
-| **Booking Context**                 | Conformist              | Provides booking statistics to the Statistics and Analytics Context. |
+| Statistics and Analytics Context               | Conformist              | Provides booking statistics to the Statistics and Analytics Context. | uses booking and usage data directly from **Booking Context**  and **Charging Station Management Context** to provide meaningful analytics.
 
 ### Mapping
 
