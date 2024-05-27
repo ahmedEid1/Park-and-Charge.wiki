@@ -6,7 +6,7 @@ This section provides an overview of the key domain concepts within the Park and
 
 ### Station Owner
 - **Attributes**: OwnerID, Name, Email, Password, PaymentInfo
-- **Description**: Represents the proprietors of charging stations. They manage station details and bookings, and have access to usage statistics and financial transactions.
+- **Description**: They manage station details and bookings, and have access to usage statistics and financial transactions.
 
 ### Car Owner
 - **Attributes**: UserID, Name, Email, Password, PaymentInfo
