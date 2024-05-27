@@ -62,7 +62,7 @@
 1. **User to Station Owner / Car Owner**: A user can be a station owner, car owner, or both.
 2. **Station Owner to Charging Station**: One station owner can manage multiple charging stations.
 3. **Charging Station to Availability**: A charging station can have multiple available time intervals, each with different pricing.
-4. **Availability to Booking**: Each availability interval can either remain available or result in a booking.
+4. **Availability to Booking**: Each availability interval can either remain available or result in one or more booking.
 5. **Charging Station to Booking**: A charging station can have multiple bookings over different time intervals.
 6. **Car Owner to Booking**: A car owner can have multiple bookings.
 7. **Booking to Payment**: Each booking results in one payment.
