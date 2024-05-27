@@ -1,4 +1,4 @@
-## Strategic Design
+## Strategic Design - Lab Assignment 4
 - [Domain Model](./domain model)
 - [Bounded Context](./bounded context)
 - [Context Mapping](./context mapping)
