@@ -3,5 +3,4 @@
 - [Bounded Context](./bounded context)
 - [Context Mapping](./context mapping)
 
-## Tactical Design
-- [Tactical Design](#tactical-design)
+## Tactical Design - TODO
