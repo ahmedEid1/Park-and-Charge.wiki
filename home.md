@@ -6,6 +6,6 @@ Welcome to the wiki documentation of our application "Park and Charge Platform "
 - [Summary (TODO)](./Summary)
 - [Functional Requirements](./Functional Requirements)
 - [Business Domain](./Business-Domain)
-- 
+- [Domain Driven Design](./Domain Driven Design)
 - [Architecture Design (TODO)](./Architecture-Design)
 - [Implementation (TODO)](./Implementation)
