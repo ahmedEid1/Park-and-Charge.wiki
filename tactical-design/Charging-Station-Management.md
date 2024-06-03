@@ -78,3 +78,6 @@ the primary focus is on handling the creation, modification, and management of c
 #### Factories
 no
 
+---
+## Diagram
+![image](uploads/7c56e080375491dba1d507f3bad8cdfc/image.png)
