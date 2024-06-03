@@ -1,6 +1,6 @@
 ### Charging Station Management
 
-the primary focus is on handling the creation, modification, and management of charging stations and their Availabilities.
+The primary focus is on handling the creation, modification, and management of charging stations and their Availabilities.
 
 #### Entities
 
