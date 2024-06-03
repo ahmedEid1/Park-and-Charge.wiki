@@ -21,4 +21,5 @@
 ![User_Management_Context_-_User_Registers_on_the_Platform_2024-06-03](uploads/0716796102c5c9cf98979483e58e3135/User_Management_Context_-_User_Registers_on_the_Platform_2024-06-03.png)
 
 ### Charging Station Management
-1. Station Owner Adds a New Charging Station
+1. Station Owner manage a Charging Station
+![Charging_Station_Management_-_Station_Owner_manage_a_Charging_Station_2024-06-03](uploads/db8501788a6c7e34e45f07b2992e03b7/Charging_Station_Management_-_Station_Owner_manage_a_Charging_Station_2024-06-03.png)
