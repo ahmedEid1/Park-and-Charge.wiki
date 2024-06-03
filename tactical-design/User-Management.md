@@ -54,8 +54,6 @@ the primary focus is on handling the creation, modification, and management of u
      - `deleteById(userID)`: Deletes a user by its ID
 
 #### Factories
-
-1. **UserFactory**
 no
 ---
 ## Diagram
