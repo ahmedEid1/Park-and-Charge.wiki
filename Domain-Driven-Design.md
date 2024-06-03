@@ -5,3 +5,4 @@
 
 ## Tactical Design - TODO
 - [Booking](./tactical-design/booking)
+- [Charging Station Management](./tactical-design/Charging Station Management)
