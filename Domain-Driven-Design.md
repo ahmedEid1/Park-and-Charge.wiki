@@ -3,11 +3,12 @@
 - [Bounded Context](./bounded context)
 - [Context Mapping](./context mapping)
 
-## Tactical Design - TODO
+## Tactical Design - Lab Assignment 5, Task 1
 - [Booking](./tactical-design/booking)
 - [Charging Station Management](./tactical-design/Charging Station Management)
+- [User Management](./tactical-design/User Management)
 ----
-## Domain storytelling diagram
+## Domain storytelling diagram - Lab Assignment 5, Task 2
 ### Booking context
 1. search for available stations
 ![Booking_Context_-_Car_Owner_Searches_for_Available_Charging_Stations_2024-06-03](uploads/9e960d7cede4f60f7ddf43f2bf206295/Booking_Context_-_Car_Owner_Searches_for_Available_Charging_Stations_2024-06-03.png)
