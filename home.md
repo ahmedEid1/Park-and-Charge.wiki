@@ -1,6 +1,6 @@
 # Park and Charge Platform 
 
-Welcome to the wiki documentation of our application "Park and Charge Platform ". Here you can find detailed documentation on each aspect of the application. Each link below will take you to a dedicated page for more specific information.
+Welcome to the wiki documentation for our application, "Park and Charge Platform." In this space, you will find detailed documentation on all aspects of the application. Clicking on any of the links below will take you to a dedicated page with more specific information.
 
 ## Contents
 - [Summary (TODO)](./Summary)
