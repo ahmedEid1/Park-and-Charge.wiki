@@ -2,21 +2,7 @@
 
 This section includes various UML diagrams and textual explanations to provide a clear understanding of the application structure.
 
-# Park and Charge Platform Domain Model
 
-
-## Domain Concepts - (*Lab Assignment 2, Task 2.2*)
-- [Domain Concepts](./domain concepts)
-
-## Strategic Design - Lab Assignment 4
-- [Domain Model](./domain model)
-- [Bounded Context](./bounded context)
-- [Context Mapping](./context mapping)
-
-## Tactical Design - Lab Assignment 5, Task 1
-- [Booking](./tactical-design/booking)
-- [Charging Station Management](./tactical-design/Charging Station Management)
-- [User Management](./tactical-design/User Management)
 
 ___________
 
