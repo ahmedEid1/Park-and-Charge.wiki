@@ -1,4 +1,9 @@
-Contents
+
+## Contents
+- [Functional Requirements](./Functional Requirements)
+- [Business Domain](./Business-Domain)
+
+
 
 
 # Functional Requirements (*Lab Assignment 2, Task 2.1*)
