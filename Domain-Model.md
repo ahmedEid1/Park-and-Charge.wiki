@@ -10,7 +10,9 @@
 - [Booking](./tactical-design/booking)
 - [Charging Station Management](./tactical-design/Charging Station Management)
 - [User Management](./tactical-design/User Management)
---
+
+___________
+
 # Domain Concepts  (*Lab Assignment 2, Task 2.2*)
 
 This section provides an overview of the key domain concepts within the Park and Charge Platform, aligned with the Domain-Driven Design (DDD) principles. The UML diagram illustrates the entities, their attributes, and the relationships between them.
