@@ -1,3 +1,6 @@
+Contents
+
+
 # Functional Requirements (*Lab Assignment 2, Task 2.1*)
 
 This section outlines the specific functionalities implemented in the application.
