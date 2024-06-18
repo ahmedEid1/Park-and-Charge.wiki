@@ -1,7 +1,7 @@
 
 ## Contents
 - [Functional Requirements](./Functional Requirements)
-- [Business Domain](./Business-Domain)
+- [Domain Model](./Domain Model)
 
 
 
