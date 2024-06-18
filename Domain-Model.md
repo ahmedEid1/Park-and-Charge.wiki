@@ -1,6 +1,9 @@
 # Park and Charge Platform Domain Model
 
 
+## Domain Concepts - (*Lab Assignment 2, Task 2.2*)
+- [Domain Concepts](./domain concepts)
+
 ## Strategic Design - Lab Assignment 4
 - [Domain Model](./domain model)
 - [Bounded Context](./bounded context)
