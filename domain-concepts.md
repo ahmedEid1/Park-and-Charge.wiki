@@ -35,6 +35,7 @@
 - **Charging Station to Availability**: each charging station can have multiple availabilities.
 - **Availability to Booking**: Each Availability can have multiple bookings at different times, hence a one-to-many relationship.
 - **Booking to Payment**: Each booking results in one payment, establishing a one-to-one relationship.
+- **User to Credit Entry**: Each user with the role car-owner has one credit entry
 
 ## UML Domain Model
 
