@@ -16,12 +16,17 @@
 - **Description**: describe a time period in which the station is available to be booked by a specific price.
 
 ### Booking
-- **Attributes**: BookingID, UserID, StationID, StartTime, EndTime, Price
-- **Description**: The action of reserving a charging station for a specified time at a certain price, made by car owners.
+- **Attributes**: BookingID, Car Owner Id, Charging Station Id, Availability Id, Time Period, Cost, and Status.
+- **Description**: A Time Slot inside an availability that a car owner selected and payed for, and thus can't be selected by other users.
 
 ### Payment
-- **Attributes**: PaymentID, BookingID, Amount, PaymentDate
-- **Description**: Financial transactions corresponding to bookings made by car owners.
+- **Attributes**: PaymentID, BookingID, Amount, Created At, Updated At, and Status
+- **Description**: Each Booking has a payment that will be created with it, it need to be completed before the booking can be confirmed, and need to be cancelled and refund if need, if the booking is to be cancelled.
+
+### CreditEntry
+- **Attributes**: Car Owner Id, and Amount
+- **Description**: A simple representation of a user credit card, it will be created when the user is created and with 1000 that will be used for paying for payment and can be updated with a new amount to mock charging 
+> - **Note**: This one is just a mock implemention to avoid using a real payment gateway like stripe.
 
 ## Relationships
 
