@@ -24,7 +24,7 @@
 - **Description**: Each Booking has a payment that will be created with it, it need to be completed before the booking can be confirmed, and need to be cancelled and refund if need, if the booking is to be cancelled.
 
 ### CreditEntry
-- **Attributes**: Car Owner Id, and Amount
+- **Attributes**: User Id, and Amount
 - **Description**: A simple representation of a user credit card, it will be created when the user is created and with 1000 that will be used for paying for payment and can be updated with a new amount to mock charging 
 > - **Note**: This one is just a mock implemention to avoid using a real payment gateway like stripe.
 
