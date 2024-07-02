@@ -39,6 +39,4 @@
 
 ## UML Domain Model
 
-Below is the UML domain model which visualizes the entities and their relationships.
-
-![diagram__2_](uploads/d47d0b5c1b84a848301cad254c3a4d0e/diagram__2_.png)
+![image](uploads/c466b0de02fd31714fb70585ba5b294f/image.png)
