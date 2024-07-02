@@ -55,7 +55,3 @@ This section outlines the specific functionalities implemented in the applicatio
   - **Priority**: Medium
   - **Actors**: All users
   - **Purpose**: Enhances navigability and usability of the platform by visually integrating geographical data.
-
----
-
-[Back to Main Page](./Home)
