@@ -1,4 +1,4 @@
-# Domain Model (*Lab Assignment 2, Task 2.2*)
+# Domain Concepts (*Lab Assignment 2, Task 2.2*)
 
 ## Entities
 
@@ -30,9 +30,10 @@
 
 ## Relationships
 
-- **Station Owner to Charging Station**: A station owner can manage multiple charging stations, reflected by a one-to-many relationship.
-- **Car Owner to Booking**: Car owners can have multiple bookings, making this a one-to-many relationship.
-- **Charging Station to Booking**: Each charging station can have multiple bookings at different times, hence a one-to-many relationship.
+- **User to Charging Station**: A User with the role of a station-owner can manage multiple charging stations, reflected by a one-to-many relationship.
+- **User to Booking**: A User with the role of a car-owner can have multiple bookings, making this a one-to-many relationship.
+- **Charging Station to Availability**: each charging station can have multiple availabilities.
+- **Availability to Booking**: Each Availability can have multiple bookings at different times, hence a one-to-many relationship.
 - **Booking to Payment**: Each booking results in one payment, establishing a one-to-one relationship.
 
 ## UML Domain Model
