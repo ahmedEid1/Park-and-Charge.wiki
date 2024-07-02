@@ -1,4 +1,4 @@
-# Domain Concepts  (*Lab Assignment 2, Task 2.2*)
+# Domain Model (*Lab Assignment 2, Task 2.2*)
 
 ## Entities
 
@@ -40,14 +40,3 @@
 Below is the UML domain model which visualizes the entities and their relationships.
 
 ![diagram__2_](uploads/d47d0b5c1b84a848301cad254c3a4d0e/diagram__2_.png)
-
-## Concept Descriptions
-
-### Charging Station
-- **Role in Application**: The fundamental entity that provides the service for which the platform is built, acting as the cornerstone for all transactions and interactions within the application.
-
-### Booking
-- **Role in Application**: The critical process that organizes the use of charging stations, avoiding scheduling conflicts and ensuring an orderly operation of services provided by the platform.
-
----
-[Back to Main Page](./Home)
