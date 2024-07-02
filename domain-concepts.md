@@ -1,20 +1,19 @@
 # Domain Concepts  (*Lab Assignment 2, Task 2.2*)
 
-This section provides an overview of the key domain concepts within the Park and Charge Platform, aligned with the Domain-Driven Design (DDD) principles. The UML diagram illustrates the entities, their attributes, and the relationships between them.
-
 ## Entities
 
-### Station Owner
-- **Attributes**: OwnerID, Name, Email, Password, PaymentInfo
-- **Description**: They manage station details and bookings, and have access to usage statistics and financial transactions.
+### User
+- **Attributes**: Id, Name, Email, Roles
+- **Description**: can be an Admin, Station Owner, Car Owner, or can be a combination of them. different roles allows the user to perform different operation
 
-### Car Owner
-- **Attributes**: UserID, Name, Email, Password, PaymentInfo
-- **Description**: Represents the users who own electric vehicles and are looking to book charging stations. They can search, book, and make payments for charging stations.
 
 ### Charging Station
-- **Attributes**: StationID, OwnerID, Location, Capacity, AvailabilityStatus
-- **Description**: Physical locations equipped with charging equipment for electric vehicles, owned by station owners and available for bookings by car owners.
+- **Attributes**: StationID, OwnerID, Location, List of Availabilities, and Current status
+- **Description**: Physical locations equipped with charging equipment for electric vehicles, owned by station owners and offered for defined time periods with selected prices to booked by car owners.
+
+### Availability
+- **Attributes**: Id, Time Period, Cost Per Hour, List of Bookings, and Status.
+- **Description**: describe a time period in which the station is available to be booked by a specific price.
 
 ### Booking
 - **Attributes**: BookingID, UserID, StationID, StartTime, EndTime, Price
