@@ -6,5 +6,7 @@
 - [Bounded Contexts - Lab Assignment 4, Task 1](./Bounded Contexts)
 - [Context Map - Lab Assignment 4, Task 2](./Context Map)
 ---
+- [Tactical Design - Lab Assignment 5, Task 1](./Tactical Design)
+---
 [Back to Main Page](./Home)
 
