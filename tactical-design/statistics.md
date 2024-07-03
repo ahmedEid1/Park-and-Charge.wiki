@@ -33,4 +33,4 @@
   - BookingCount (long): Number of bookings for the charging station
 
 ----
-![image](uploads/6b3804a861c5c8e5eb210394e3b386fa/image.png)
+![image](uploads/baa380a0039d9a11fa5ad065b5ef9960/image.png)
