@@ -5,7 +5,6 @@
 - [Domain Concepts - Lab Assignment 2, Task 2.2](./domain concepts)
 
 ## Strategic Design - Lab Assignment 4
-- [Domain Model](./domain model)
 - [Bounded Context](./bounded context)
 - [Context Mapping](./context mapping)
 
