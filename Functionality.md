@@ -8,5 +8,7 @@
 ---
 - [Tactical Design - Lab Assignment 5, Task 1](./Tactical Design)
 ---
+- [Domain storytelling - Lab Assignment 5, Task 2](./Domain storytelling)
+---
 [Back to Main Page](./Home)
 
