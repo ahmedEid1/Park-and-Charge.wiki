@@ -2,11 +2,11 @@
 ## Domain storytelling diagram - Lab Assignment 5, Task 2
 ### Booking context
 1. search for available stations
-![Booking_Context_-_Car_Owner_Searches_for_Available_Charging_Stations_2024-06-03]![Searcg_available_stations](uploads/2e8852fe7b5f2ab5e9a4ccf33ebb9b4f/Searcg_available_stations.png)
+![Searcg_available_stations](uploads/2e8852fe7b5f2ab5e9a4ccf33ebb9b4f/Searcg_available_stations.png)
 2. booking a time interval in an availability 
-![Booking_Context_-_Car_Owner_books_a_Charging_Station_2024-06-03]![booking_a_time_interval](uploads/cfaff0397e7ee80e698e84037db3ae60/booking_a_time_interval.png)
+![booking_a_time_interval](uploads/cfaff0397e7ee80e698e84037db3ae60/booking_a_time_interval.png)
 3. cancel a booking
-![Booking_Context_-_Car_Owner_Cancels_a_Booking_2024-06-03]![Cancel_booking](uploads/3049b6076e82017a3fa1829a0af33943/Cancel_booking.png)
+![Cancel_booking](uploads/3049b6076e82017a3fa1829a0af33943/Cancel_booking.png)
 
 ### User Management Context
 1.  Registers on the Platform
