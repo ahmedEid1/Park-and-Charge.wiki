@@ -1,4 +1,4 @@
-# Park and Charge Platform Domain Model
+# Domain Model (*Lab Assignment 2, Task 2.2*)
 
 ### User
 - **Attributes**: 
