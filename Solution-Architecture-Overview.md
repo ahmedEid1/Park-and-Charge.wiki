@@ -25,7 +25,7 @@
 Services communicate using Feign clients, which simplify HTTP requests between microservices.
 
 - **Booking Service**:
-  - **Availability Client**: Checks availability Of the Station.
+  - **Availability Client**: get an availability a sync new booking to it.
   - **Payment Client**: Interacts with Payment Service for payment verification.
   - **Statistics Client**: Sends booking data to Statistics Service.
 
