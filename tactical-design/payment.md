@@ -91,4 +91,4 @@
   - `findById(String paymentId)`: Finds a payment by ID
   - `update(Payment payment)`: Updates an existing payment
 ---
-![image](uploads/bfb08bd9217a7df37a5f19f5291c3173/image.png)
+![image](uploads/a12c77c487f06b468e6c1f1c9a61a773/image.png)
