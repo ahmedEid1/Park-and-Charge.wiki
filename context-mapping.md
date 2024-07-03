@@ -1,23 +1,36 @@
-# Park and Charge Platform Context Map
-
-## Bounded Contexts and Their Relationships
-
-### Context Mapping
+# Context Map - Lab Assignment 4, Task 2
 
 #### User Management Context
-- **Pattern**: Customer-Supplier
-- **Description**: Supplies user data to the **Booking Context** and **Charging Station Management Context**.
+- **Pattern**: Customer-Supplier (Only exists for payment mock, will not be there if we are using a real gateway
+   - **Description**: calls the "`Payment Context`" when a user is created a credit entry for the user
+     - Customer: User Management Context
+     - Supplier: Payment Context
 
 #### Booking Context
 - **Pattern**: Anti-Corruption Layer
-- **Description**: Verifies station *availability* from the **Charging Station Management Context** *availability* without directly coupling to its model.
+   - **Description**: Get the Availability from the `Charging Station Context` and then map it to the 
+      Availability entity of the Booking Context.
 
 - **Pattern**: Customer-Supplier
-- **Description**: Supplies booking data to the **Payment Context** for payment processing.
+   
+    - **Description**: the `Charging Station Context` to sync (add/remove) bookings for an 
+           availability.
+     - Customer: Booking  Context
+     - Supplier: Charging Station Context
 
-#### Statistics and Analytics Context
-- **Pattern**: Conformist
-- **Description**: Consumes and conforms to the data provided by the **Booking Context** and the **Charging Station Management Context** to provide meaningful analytics.
+- **Pattern:** Customer-Supplier  
+    - **Description:** The Payment Context handles payment transactions when creating or canceling a booking.  
+        - **Customer:** Booking Context  
+        - **Supplier:** Payment Context  
+        - **Details:**
+            - When a booking is created, the Booking Context requests the Payment Context to create a payment.
+            - When a booking is canceled, the Booking Context requests the Payment Context to cancel the payment.
+
+- **Pattern:** Conformist  
+    - **Description:** The Statistics Context conforms to the events published by the Booking Context to update booking count and total revenue.
+        - **Details:**
+            - When a booking is created, the Booking Context publishes an event that the Statistics Context subscribes to in order to increase the booking count and total revenue.
+            - When a booking is canceled, the Booking Context publishes an event that the Statistics Context subscribes to in order to decrease the booking count and total revenue.
 
 ----
 ![image](uploads/a59ee854d6a5b4e99c6659397506dd60/image.png)
