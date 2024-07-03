@@ -53,6 +53,5 @@
 
 ## Factories
 No
-
 ----
-![image](uploads/5ec4a9575818d2dd9e2ed3564b88d926/image.png)
+![image](uploads/650f325aaf1273a6533a744868f2a532/image.png)
