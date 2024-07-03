@@ -1,60 +1,52 @@
-### User Management
+## Entities
+**User** is the key entity in the User Management bounded context.
 
-the primary focus is on handling the creation, modification, and management of users within the platform.
+### User
+- **Attributes**:
+  - `ID` (UserId): Unique identifier for the user
+  - `Name` (Name): Name of the user
+  - `Email` (Email): Email address of the user
+  - `Roles` (List<UserRole>): List of roles assigned to the user
 
-#### Entities
+## Value Objects
 
-1. **User**
-   - Attributes:
-     - `UserID`: Unique identifier for the user
-     - `Name`: Full name of the user
-     - `Email`: Contact email address
-     - `Password`: Encrypted user password
-     - `PaymentInfo`: Information for billing and payments
-     - `Roles`: List of roles assigned to the user (Admin, StationOwner, CarOwner)
+- **ID**: Encapsulates unique identifiers
+  - Types: `UserId`
+- **Name**: Represents the name of the user
+  - Attributes:
+    - `FirstName` (String): First name of the user
+    - `LastName` (String): Last name of the user
+- **Email**: Represents the email address of the user
+  - Attributes:
+    - `EmailAddress` (String): The email address
+- **UserRole**: Represents the role assigned to the user
+  - Attributes:
+    - `RoleName` (String): The name of the role
 
-#### Value Objects
+## Aggregates
+- **User** (Root):
+  - Manages the life cycle of **User** within the user management context
+  - Ensures consistency within the boundary
+  - Attributes: `ID` (UserId), `Name` (Name), `Email` (Email), `Roles` (List<UserRole>)
+  - Methods:
+    - `update(Name name, Email email, List<UserRole> roles)`: Updates the user's details
+    - `addRole(UserRole role)`: Adds a new role to the user
+    - `removeRole(UserRole role)`: Removes a role from the user
+    - `setRoles(List<UserRole> roles)`: Sets the roles for the user
 
-1. **PaymentInfo**
-   - billing and payment details such as credit card information or bank account details
+## Services
 
-2. **Email**
-   - a valid email address format
+- **UserService**: Handles the processes related to managing users
+  - Methods:
+    - `createUser(Name name, Email email, List<UserRole> roles)`: Creates a new user
+    - `updateUser(UserId userId, Name name, Email email, List<UserRole> roles)`: Updates an existing user's details
 
-3. **Password**
-   - password hashing and validation logic
+## Repositories
 
-4. **Role**
-   - a role assigned to a user (Admin, StationOwner, CarOwner)
+- **UserRepository**: CRUD operations on **User** entities
 
-#### Aggregates
-
-1. **User (Root)**
-   - Manages the lifecycle of the user entities
-
-#### Services
-
-1. **UserService**
-   - Handles the creation, modification, and deletion of users and their roles
-   - Methods:
-     - `createUser(name, email, password, paymentInfo?)`: Registers a new user
-     - `updateUser(userID, name, email, password, paymentInfo?)`: Modifies details of an existing user
-     - `deleteUser(userID)`: Deletes a user
-     - `assignRole(userID, role)`: Assigns a role to a user (Admin, StationOwner, CarOwner)
-     - `removeRole(userID, role)`: Removes a role from a user
-
-#### Repositories
-
-1. **UserRepository**
-   - CRUD operations for User entities
-   - Methods:
-     - `save(user)`: Persists a user
-     - `findById(userID)`: Finds a user by its ID
-     - `findByEmail(email)`: Finds a user by their email
-     - `deleteById(userID)`: Deletes a user by its ID
-
-#### Factories
-no
+## Factories
+No
 ---
 ## Diagram
-![image](uploads/c4e4934827c0986c85daf7f89b32f76d/image.png)
+![image](uploads/78963e7f1001e628f1086139e59ae445/image.png)
