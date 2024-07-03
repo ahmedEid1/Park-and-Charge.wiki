@@ -5,7 +5,7 @@
   - `UserID`: Unique identifier for the user
   - `Name`: Full name of the user
   - `Email`: Contact email address
-  - Roles: a list of the user roles
+  - `Roles`: a list of the user roles
 
 ### Charging Station
 - **Attributes**: 
