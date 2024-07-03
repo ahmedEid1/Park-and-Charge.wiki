@@ -1,4 +1,4 @@
-# Park and Charge Platform Bounded Contexts
+# Bounded Contexts - Lab Assignment 4, Task 1
 
 ### Bounded Contexts
 
