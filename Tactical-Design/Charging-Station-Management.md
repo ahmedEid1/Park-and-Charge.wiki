@@ -1,83 +1,68 @@
-### Charging Station Management
+## Entities
+**ChargingStation**, **Availability**, and **Booking** are the key entities in the Charging Station bounded context.
 
-The primary focus is on handling the creation, modification, and management of charging stations and their Availabilities.
+### ChargingStation
+- **Attributes**:
+  - `ID` (ChargingStationId): Unique identifier for the charging station
+  - `Name` (String): Name of the charging station
+  - `OwnerID` (ChargingStationOwnerId): Identifier of the owner of the charging station
+  - `Location` (Location): Location details of the charging station
+  - `Availabilities` (List<Availability>): List of available time periods for the charging station
 
-#### Entities
+### Availability
+- **Attributes**:
+  - `ID` (AvailabilityId): Unique identifier for each freely selectable period
+  - `TimePeriod` (TimePeriod): Time period indicating the start and end of the freely selectable interval
+  - `CostPerHour` (Money): Price charged per hour for the interval
+  - `Bookings` (List<Booking>): List of bookings within this availability period
 
-1. **Charging Station**
-   - Attributes:
-     - `ID`: Unique identifier for the charging station
-     - `OwnerID`: Identifier of the station owner
-     - `Location`: Physical location of the charging station
-     - `Capacity`: Maximum number of vehicles that can charge simultaneously
+### Booking
+- **Attributes**:
+  - `ID` (BookingId): Unique identifier for the booking
+  - `TimePeriod` (TimePeriod): Time period indicating the start and end of the booked interval
 
-2. **Availability**
-   - Attributes:
-     - `ID`: Unique identifier for each freely selectable period
-     - `StationID`: Identifier of the associated charging station
-     - `StartTime`: Start of the freely selectable interval
-     - `EndTime`: End of the interval
-     - `PricePerInterval`: Price charged for the interval
-     - `Bookings`: List of bookings-ids associated with the charging station
+## Value Objects
 
-#### Value Objects
+- **ID**: Encapsulates unique identifiers
+  - Types: `ChargingStationId`, `AvailabilityId`, `BookingId`, `ChargingStationOwnerId`
+- **TimePeriod**: Represents the time period values for `StartTime` and `EndTime` and handles overlaps
+  - Attributes:
+    - `StartTime` (LocalDateTime): Start time of the period
+    - `EndTime` (LocalDateTime): End time of the period
+- **Money**: Encapsulates monetary values like `Cost` and `CostPerHour`
+  - Attributes:
+    - `Amount` (BigDecimal): The monetary amount
+    - `Currency` (String): The currency code (e.g., USD, EUR)
+- **Location**: Encapsulates the location details of the charging station
+  - Attributes:
+    - `Latitude` (Double): Latitude coordinate
+    - `Longitude` (Double): Longitude coordinate
+    - `Address` (String): Address details
 
-1. **Location**
-   - latitude, longitude, and address
+## Aggregates
+- **ChargingStation** (Root):
+  - Manages the life cycle of **Availability** and **Booking** within the charging station
+  - Ensures consistency within the boundary
+  - Attributes: `ID` (ChargingStationId), `Name` (String), `OwnerID` (ChargingStationOwnerId), `Location` (Location), `Availabilities` (List<Availability>)
+  - Relationships: Manages **Availability** and **Booking** entities within the charging station
+  - Methods:
+    - `addAvailability(Availability availability)`: Adds a new availability period to the charging station
 
-2. **Capacity**
-   - maximum number of vehicles that can charge simultaneously
+## Services
 
-3. **DateTime**
-   - the start and end times for availability intervals
+- **ChargingStationService**: Handles the processes related to managing charging stations
+  - Methods:
+    - `addAvailability(Availability availability)`: Adds a new availability period to the charging station
 
-4. **Money**
-   - the currency and amount charged for an interval
+## Repositories
 
-5. **Id**
-   - unique identifier
+- **ChargingStationRepository**: CRUD operations on **ChargingStation** entities
+- **AvailabilityRepository**: CRUD operations on **Availability** entities
+- **BookingRepository**: CRUD operations on **Booking** entities
 
-#### Aggregates
-
-1. **Charging Station (Root)**
-   - Relationships: Manages `Availability` entities associated with a Charging Station
-
-2. **Availability (Part)**
-   - Managed by the Charging Station aggregate root
-
-#### Services
-
-1. **ChargingStationService**
-   - Handles the creation, modification, and deletion of charging stations, and availabilities
-
-   - Methods:
-     - `createChargingStation(ownerID, location, capacity)`
-     - `updateChargingStation(stationID, location, capacity)`
-     - `deleteChargingStation(stationID)`: Deletes a charging station
-     - `addAvailability(stationID, startTime, endTime, pricePerInterval)`
-     - `updateAvailability(availabilityID, startTime, endTime, pricePerInterval)`
-     - `deleteAvailability(availabilityID)`
-
-#### Repositories
-
-1. **ChargingStationRepository**
-   - CRUD operations for Charging Station entities
-   - Methods:
-     - `save(chargingStation)`
-     - `findById(stationID)`
-     - `deleteById(stationID)`
-
-2. **AvailabilityRepository**
-   - CRUD operations for Availability entities
-   - Methods:
-     - `save(availability)`
-     - `findById(availabilityID)`
-     - `findByStationId(stationID)`: Finds all availability periods for a given charging station
-     - `deleteById(availabilityID)`
-
-#### Factories
-no
+## Factories
+No
 
 ---
 ## Diagram
-![image](uploads/7c56e080375491dba1d507f3bad8cdfc/image.png)
+![image](uploads/53d909979f821d6c234cca2afa007b65/image.png)
