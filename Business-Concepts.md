@@ -1,4 +1,4 @@
-# Domain Concepts (*Lab Assignment 2, Task 2.2*)
+# Business  Concepts (*Lab Assignment 2, Task 2.2*)
 
 ## Entities
 
