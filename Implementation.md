@@ -2,13 +2,28 @@
 
 ## Technologies
 
-- **Technology 1**: Explanation of how this technology is used and why it was chosen.
-- **Technology 2**: Explanation of how this technology is used and why it was chosen.
+### Core Frameworks and Tools
+- **Spring Boot**
+- **Spring Cloud**
 
-## Solution Architecture
+### Configuration and Service Discovery
+- **Spring Cloud Config**
+- **Netflix Eureka**
 
-- **Overview of the Architecture**: High-level architecture overview.
-- **Detailed Component Breakdown**: Detailed description of how each component is implemented.
 
----
+### API Gateway, and Circuit Breaker
+- **Spring Cloud Gateway**
+- **Resilience4j**
+
+### Build and Dependency Management
+- **Maven**: Build automation tool used for project management and comprehension.
+
+### Containerization
+- **Docker**
+- **Docker Compose**
+
+### Frontend
+- **Frontend Application**: Angular 
+
+
 [Back to Main Page](./Home)
