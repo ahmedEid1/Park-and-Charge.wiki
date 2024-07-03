@@ -2,6 +2,5 @@
 
 ## Contents
 - [Functionality - Lab Assignment 2, 4, 5](./Functionality)
-- [Architecture Design](./Architecture Design)
 - [Implementation](./Implementation)
 
