@@ -3,18 +3,36 @@
 ### CreditEntry
 - **Attributes**:
   - `ID` (CreditEntryId): Unique identifier for the credit entry
-  - `CarOwnerId` (CarOwnerId): the owner of the credit
-  - `Amount` (BigDecimal): Amount of the credit entry
+  - `CarOwnerId` (CarOwnerId): Identifier of the car owner
+  - `TotalAmount` (Money): Total amount of the credit entry
+
+- **Methods**:
+  - `addCreditAmount(Money creditAmount)`: Adds a specified amount to the total amount
+  - `subtractCreditAmount(Money creditAmount)`: Subtracts a specified amount from the total amount
+  - `getCarOwnerId()`: Returns the car owner ID
+  - `getTotalAmount()`: Returns the total amount
+  - `setTotalAmount(Money amount)`: Sets the total amount
 
 ### Payment
 - **Attributes**:
-  - `ID` (String): Unique identifier for the payment
-  - `UserId` (String): Identifier of the user making the payment
-  - `OrderId` (String): Identifier of the order related to the payment
-  - `Status` (String): Status of the payment (e.g., completed, pending)
-  - `Created At` (LocalDateTime): Creation Time
-  - `Update At` (LocalDateTime): Update Time
-  - `Amount` (Double): Amount of the payment
+  - `ID` (PaymentId): Unique identifier for the payment
+  - `BookingId` (BookingId): Identifier of the related booking
+  - `CarOwnerId` (CarOwnerId): Identifier of the car owner
+  - `Amount` (Money): Amount of the payment
+  - `CreatedAt` (ZonedDateTime): Creation timestamp
+  - `UpdatedAt` (ZonedDateTime): Last updated timestamp
+  - `Status` (PaymentStatus): Status of the payment (e.g., PENDING, PAID, CANCELLED, FAILED)
+
+- **Methods**:
+  - `pay()`: Marks the payment as paid and updates the timestamp
+  - `cancel()`: Marks the payment as cancelled and updates the timestamp
+  - `fail()`: Marks the payment as failed and updates the timestamp
+  - `getBookingId()`: Returns the booking ID
+  - `getCarOwnerId()`: Returns the car owner ID
+  - `getAmount()`: Returns the payment amount
+  - `getStatus()`: Returns the payment status
+  - `getCreatedAt()`: Returns the creation timestamp
+  - `getUpdatedAt()`: Returns the last updated timestamp
 
 ## Value Objects
 
@@ -22,21 +40,47 @@
 - **Attributes**:
   - `ID` (String): Unique identifier for a credit entry, generated using UUID
 
+### PaymentId
+- **Attributes**:
+  - `ID` (String): Unique identifier for a payment, generated using UUID
+
+### Other Value Objects
+- **CarOwnerId**: Represents the car owner identifier
+- **BookingId**: Represents the booking identifier
+- **Money**: Represents monetary values
+- **PaymentStatus**: Represents the status of the payment (e.g., PENDING, PAID, CANCELLED, FAILED)
+
 ## Aggregates
 
 ### Payment (Root)
 - Manages the life cycle of payment entities
 - Ensures consistency within the boundary
-
+- **Attributes**:
+  - `ID` (PaymentId): Unique identifier for the payment
+  - `BookingId` (BookingId): Identifier of the related booking
+  - `CarOwnerId` (CarOwnerId): Identifier of the car owner
+  - `Amount` (Money): Amount of the payment
+  - `CreatedAt` (ZonedDateTime): Creation timestamp
+  - `UpdatedAt` (ZonedDateTime): Last updated timestamp
+  - `Status` (PaymentStatus): Status of the payment (e.g., PENDING, PAID, CANCELLED, FAILED)
+- **Methods**:
+  - `pay()`: Marks the payment as paid and updates the timestamp
+  - `cancel()`: Marks the payment as cancelled and updates the timestamp
+  - `fail()`: Marks the payment as failed and updates the timestamp
+  - `getBookingId()`: Returns the booking ID
+  - `getCarOwnerId()`: Returns the car owner ID
+  - `getAmount()`: Returns the payment amount
+  - `getStatus()`: Returns the payment status
+  - `getCreatedAt()`: Returns the creation timestamp
+  - `getUpdatedAt()`: Returns the last updated timestamp
 
 ## Services
 
-### PaymentService
-- Handles the processes related to managing payments
+### PaymentDomainService
 - **Methods**:
-  - `createPayment(Payment payment)`: Creates a new payment
-  - `completePayment(Payment payment)`: Complete a new payment
-  - `cancellPayment(Payment payment)`: Cancell a new payment
+  - `createPayment(CarOwnerId carOwnerId, BookingId bookingId, Money amount)`: Creates a new payment
+  - `pay(Payment payment, CreditEntry creditEntry)`: Marks the payment as paid and updates the credit entry
+  - `cancel(Payment payment, CreditEntry creditEntry)`: Cancels the payment and updates the credit entry
 
 ## Repositories
 
@@ -45,5 +89,6 @@
 - **Methods**:
   - `save(Payment payment)`: Saves a new payment
   - `findById(String paymentId)`: Finds a payment by ID
+  - `update(Payment payment)`: Updates an existing payment
 ---
-![image](uploads/3f725cde4738d7148fc8bda2194a7337/image.png)
+![image](uploads/7883eb2b4aed459972838e9df18070dc/image.png)
