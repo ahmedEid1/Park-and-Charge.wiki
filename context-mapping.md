@@ -19,7 +19,7 @@
      - Supplier: Charging Station Context
 
 - **Pattern:** Customer-Supplier  
-    - **Description:** The Payment Context handles payment transactions when creating or canceling a booking.  
+    - **Description:** The `Payment Context` handles payment transactions when creating or canceling a booking.  
         - **Customer:** Booking Context  
         - **Supplier:** Payment Context  
         - **Details:**
@@ -27,10 +27,10 @@
             - When a booking is canceled, the Booking Context requests the Payment Context to cancel the payment.
 
 - **Pattern:** Conformist  
-    - **Description:** The Statistics Context conforms to the events published by the Booking Context to update booking count and total revenue.
+    - **Description:** The `Statistics Context` conforms to the events published by the Booking Context to update booking count and total revenue.
         - **Details:**
             - When a booking is created, the Booking Context publishes an event that the Statistics Context subscribes to in order to increase the booking count and total revenue.
             - When a booking is canceled, the Booking Context publishes an event that the Statistics Context subscribes to in order to decrease the booking count and total revenue.
 
 ----
-![image](uploads/a59ee854d6a5b4e99c6659397506dd60/image.png)
+![image](uploads/97483295c1e291bc139473789d16e8fa/image.png)
