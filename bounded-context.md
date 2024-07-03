@@ -33,4 +33,4 @@
   - **Statistic**: Records The booking count and total revenue of a station
 
 ----
-![image](uploads/2e62237ca3bd0cc332c3d38ef661f63f/image.png)
+![image](uploads/6fbeae18aeb8a7f616febbd891574ab0/image.png)
