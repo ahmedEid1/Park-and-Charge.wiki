@@ -1,11 +1,8 @@
 # Park and Charge Platform 
 
-Welcome to the wiki documentation for our application, "Park and Charge Platform." In this space, you will find detailed documentation on all aspects of the application. Clicking on any of the links below will take you to a dedicated page with more specific information.
-
 ## Contents
 - [Functionality - Lab Assignment 2, 4, 5](./Functionality)
 - [Architecture Design](./Architecture Design)
-- [Domain Driven Design](./Domain Driven Design)
 - [Architecture Design(TODO)](./Architecture-Design)
 - [Implementation (TODO)](./Implementation)
 
