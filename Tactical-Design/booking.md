@@ -3,39 +3,48 @@
 
 ### Availability
 - **Attributes**:
-  - `ID`: Unique identifier for each freely selectable period
-  - `StationID`: Identifier of the associated charging station
-  - `StartTime`: Start of the freely selectable interval
-  - `EndTime`: End of the interval
-  - `PricePerHour`: Price charged for the interval
+  - `ID` (AvailabilityId): Unique identifier for each freely selectable period
+  - `ChargingStationID` (ChargingStationId): Identifier of the associated charging station
+  - `TimePeriod` (TimePeriod): Time period indicating the start and end of the freely selectable interval
+  - `CostPerHour` (Money): Price charged per hour for the interval
+  - `Bookings` (List<TimePeriod>): List of time periods already booked
 
 ### Booking
 - **Attributes**:
-  - `ID`: Unique identifier for the booking
-  - `UserID`: Identifier of the car owner who booked the station
-  - `AvailabilityID`: Identifier of the availability that the booking is part of
-  - `StartTime`: Start of the booked interval
-  - `EndTime`: End of the booked interval
-  - `Price`: Price charged for the booking
+  - `ID` (BookingId): Unique identifier for the booking
+  - `AvailabilityID` (AvailabilityId): Identifier of the availability that the booking is part of
+  - `TimePeriod` (TimePeriod): Time period indicating the start and end of the booked interval
+  - `Cost` (Money): Price charged for the booking
+  - `CarOwnerID` (CarOwnerId): Identifier of the car owner who booked the station
+  - `Status` (BookingStatus): Status of the booking (e.g., PENDING, CONFIRMED, CANCELLED)
 
 ## Value Objects
 
 - **ID**: Encapsulates unique identifiers
-- **DateTime**: Represents the date and time values for `StartTime` and `EndTime` _(could be considered part of a domain-specific value object if additional behaviors are required)_
-- **Money**: Encapsulates monetary values like `Price` and `PricePerHour`
+  - Types: `AvailabilityId`, `BookingId`, `ChargingStationId`, `CarOwnerId`
+- **TimePeriod**: Represents the time period values for `StartTime` and `EndTime` and handles overlaps
+  - Attributes:
+    - `StartTime` (DateTime): Start time of the period
+    - `EndTime` (DateTime): End time of the period
+- **Money**: Encapsulates monetary values like `Cost` and `CostPerHour`
+  - Attributes:
+    - `Amount` (BigDecimal): The monetary amount
 
 ## Aggregates
 - **Availability** (Root):
   - Manages the life cycle of **Booking** created in an Availability
   - Ensures consistency within the boundary
-  - Attributes: `ID`, `StationID`, `StartTime`, `EndTime`, `PricePerHour`, `BookingStatus`
+  - Attributes: `ID` (AvailabilityId), `ChargingStationID` (ChargingStationId), `TimePeriod` (TimePeriod), `CostPerHour` (Money), `Bookings` (List<TimePeriod>)
   - Relationships: Manages **Booking** entities created in an Availability
+  - Methods: 
+    - `isTimePeriodAvailable(TimePeriod period)`: Checks if the period is available
+    - `calculateCostForPeriod(TimePeriod period)`: Calculates the cost for the given period
 
 ## Services
 
 - **BookingService**: Handles the entire process of creating a booking (validating, creation, and firing event)
   - Methods:
-    - `bookChargingStation(userID, availabilityID, startTime, endTime)`: Orchestrates the booking process, ensuring that the selected time interval is available and then creates a **Booking** and the related events (payment).
+    - `bookChargingStation(userID (CarOwnerId), availabilityID (AvailabilityId), startTime (DateTime), endTime (DateTime))`: Orchestrates the booking process, ensuring that the selected time interval is available and then creates a **Booking** and the related events (payment).
 
 ## Repositories
 
@@ -46,4 +55,4 @@
 No
 
 ----
-![image](uploads/bf12ea0fe08c9b1d5544c835c91c132e/image.png)
+![image](uploads/5ec4a9575818d2dd9e2ed3564b88d926/image.png)
