@@ -1,7 +1,7 @@
 # Context Map - Lab Assignment 4, Task 2
 
 #### User Management Context
-- **Pattern**: Customer-Supplier (Only exists for payment mock, will not be there if we are using a real gateway
+- **Pattern**: Customer-Supplier (Only exists for payment mock, will not be there if we are using a real payment gateway)
    - **Description**: calls the "`Payment Context`" when a user is created a credit entry for the user
      - Customer: User Management Context
      - Supplier: Payment Context
