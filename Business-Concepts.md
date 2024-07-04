@@ -3,13 +3,13 @@
 ## Entities
 
 ### User
-- **Attributes**: Id, Name, Email, Roles
-- **Description**: can be an Admin, Station Owner, Car Owner, or can be a combination of them. different roles allows the user to perform different operation
+- **Attributes**: ID, Name, Email, Roles
+- **Description**: can be an Admin, Station Owner, Car Owner, or a combination of them. different roles allows the user to perform different operation
 
 
 ### Charging Station
 - **Attributes**: StationID, OwnerID, Location, List of Availabilities, and Current status
-- **Description**: Physical locations equipped with charging equipment for electric vehicles, owned by station owners and offered for defined time periods with selected prices to booked by car owners.
+- **Description**: Physical locations equipped with charging equipment for electric vehicles, owned by station owners, and offered for defined time periods with selected prices to booked by car owners.
 
 ### Availability
 - **Attributes**: Id, Time Period, Cost Per Hour, List of Bookings, and Status.
@@ -31,7 +31,7 @@
 ## Relationships
 
 - **User to Charging Station**: A User with the role of a station-owner can manage multiple charging stations, reflected by a one-to-many relationship.
-- **User to Booking**: A User with the role of a car-owner can have multiple bookings, making this a one-to-many relationship.
+- **User to Booking**: A User with the role of a car owner can have multiple bookings, making this a one-to-many relationship.
 - **Charging Station to Availability**: each charging station can have multiple availabilities.
 - **Availability to Booking**: Each Availability can have multiple bookings at different times, hence a one-to-many relationship.
 - **Booking to Payment**: Each booking results in one payment, establishing a one-to-one relationship.
